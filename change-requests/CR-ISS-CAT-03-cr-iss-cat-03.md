@@ -1,4 +1,4 @@
-# CR-CR-ISS-CAT-03: InformationSystemService Candidate Corpus
+# CR-ISS-CAT-03: InformationSystemService Candidate Corpus
 
 **Status**: Landed (this PR)
 

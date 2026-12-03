@@ -1,4 +1,4 @@
-# CR-CR-ISS-CAT-05: InformationSystemService Candidate Admission Batch 02 (Data API (clever.com) … API Reference: Billing (zuora.com))
+# CR-ISS-CAT-05: InformationSystemService Candidate Admission Batch 02 (Data API (clever.com) to API Reference: Billing (zuora.com))
 
 **Status**: Landed (this PR)
 
