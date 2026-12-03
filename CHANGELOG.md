@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### CR-ISS-CAT-10: Register and Changelog Reconciliation
+
+Documentation-only correction of the CR-ISS-CAT-07 renaming artifacts: the re-point and initial population CR is restored to its landed identifier CR-ISS-CAT-02 (the CR-ISS-CAT-07 mapping row pointed it at CR-ISS-CAT-06, colliding with the ingestion groundwork CR); the CR index is rebuilt as one table with valid links and statuses; the `CR-CR-` double prefix is removed from three CR headers and two CHANGELOG references. No records, entities, schemas or gates change.
+
 ### CR-ISS-CAT-09: Canonical Admission Wave
 
 3025 InformationSystemService records promoted from the candidate slot to the canonical slot (provenance ladder completed per record; evidence citations preserved; ids untouched). Index: canonical 3025, candidates 0. All gates green.
@@ -34,9 +38,9 @@ programme): hybrid pointer pinned to OpenDEAM v0.8.0;
 catalogue-instance layer; vendored relationship-instance contract; fixtures;
 gates 1-6 wired into `validate-catalogue.yml` plus allocation and authorship
 workflows; FOUNDATIONS (D-1..D-6) and record documentation standard. No
-records admitted (population gated on CR-CR-ISS-CAT-06).
+records admitted (population gated on CR-ISS-CAT-02).
 
-### `CR-CR-ISS-CAT-06`: platform service catalogue re-point and initial population
+### `CR-ISS-CAT-02`: platform service catalogue re-point and initial population
 
 Kit re-pointed from the stale information-system-service identity to the
 platform-service identity of OpenDEAM v0.8.0 (`dea:entity-platform-service`,

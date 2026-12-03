@@ -1,4 +1,4 @@
-# CR-CR-ISS-CAT-04: InformationSystemService Candidate Admission Batch 01 (1Forge Finance APIs (1forge.com) … Clever-Cloud API (clever-cloud.com))
+# CR-ISS-CAT-04: InformationSystemService Candidate Admission Batch 01 (1Forge Finance APIs (1forge.com) to Clever-Cloud API (clever-cloud.com))
 
 **Status**: Landed (this PR)
 
